@@ -1247,3 +1247,77 @@ footer {
     object-fit: contain;
     background: #120c1c;
 }
+
+/* =========================================
+   PORTRAIT PERSONAL VIDEO DESIGN
+   ========================================= */
+
+#meet-me .meet-container {
+    max-width: 950px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+#meet-me .video-wrapper {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    border: 2px solid var(--gold);
+    border-radius: 22px;
+    overflow: hidden;
+    background: var(--purple);
+    box-shadow:
+        12px 12px 0 rgba(217,183,124,.15),
+        0 15px 40px rgba(32,19,47,.15);
+}
+
+#meet-me .video-wrapper video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    background: var(--purple);
+}
+
+#meet-me .meet-content h3 {
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+#meet-me .meet-content p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    #meet-me .meet-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    #meet-me .video-wrapper {
+        max-width: 280px;
+    }
+
+    #meet-me .meet-content {
+        text-align: center;
+    }
+
+    #meet-me .meet-content h3 {
+        font-size: 30px;
+    }
+
+    #meet-me .meet-content p {
+        font-size: 15px;
+    }
+}
