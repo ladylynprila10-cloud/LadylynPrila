@@ -1229,3 +1229,21 @@ footer {
     }
 
 }
+
+/* PERSONAL INTRODUCTION VIDEO PLAYER */
+
+.video-wrapper {
+    background: var(--purple);
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(32,19,47,.15);
+}
+
+.video-wrapper video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #120c1c;
+}
