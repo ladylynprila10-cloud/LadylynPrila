@@ -941,3 +941,69 @@ main>section:not(.hero) h2::after,.journey-timeline::before,.milestone::before{b
         text-align: center;
     }
 }
+
+/* =========================================
+   PREMIUM PORTFOLIO FOOTER
+   ========================================= */
+
+.portfolio-footer {
+    background: #512c40;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 6% 20px;
+}
+
+.footer-brand {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: bold;
+    color: #ebd3cf;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.portfolio-footer h3 {
+    font-family: var(--heading-font, Georgia);
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.portfolio-footer p {
+    color: #ebd3cf;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.footer-links,
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.footer-links a,
+.footer-socials a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-socials a {
+    color: #ebd3cf;
+}
+
+.footer-links a:hover,
+.footer-socials a:hover {
+    text-decoration: underline;
+}
+
+.footer-copyright {
+    max-width: 1440px;
+    margin: 28px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    color: #ebd3cf;
+    font-size: 12px;
+}
