@@ -5,10 +5,31 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Ladylyn Prila, MAEd | Healthcare Operations Leader</title>
-<link href="style.css?v=25" rel="stylesheet"/>
+<link href="style.css?v=26" rel="stylesheet"/>
 <style>
 #contact .contact-information h3 { color: #ffffff; }
 #contact .contact-information p { color: #f1e0e5; }
+
+/* ABA introduction: self-contained styles */
+#meet-me{padding:44px 5%;background:#fff;}
+#meet-me .section-heading{display:block;margin:0 auto 28px;text-align:center;}
+#meet-me .meet-container{display:grid;max-width:1100px;margin:auto;grid-template-columns:260px minmax(0,1fr);gap:38px;align-items:center;}
+#meet-me .intro-media{min-width:0;}
+#meet-me .video-wrapper{max-width:260px;margin:auto;}
+#meet-me .intro-caption{text-align:center;font-size:13px;color:#735e68;margin:10px 0 0;}
+#meet-me .meet-content{text-align:left;min-width:0;}
+#meet-me .meet-content h3{font-size:clamp(25px,2.6vw,36px);margin-bottom:12px;color:#512c40;}
+#meet-me .meet-content p{font-size:15px;line-height:1.65;margin-bottom:10px;color:#735e68;}
+#meet-me .aba-skills{margin-top:18px;padding:18px;background:#fff8f6;border:1px solid #ebd3cf;border-radius:12px;}
+#meet-me .aba-skills h4{font-size:20px;color:#512c40;margin-bottom:12px;}
+#meet-me .aba-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+#meet-me .aba-grid>div{position:relative;display:block;background:#fff;border:1px solid #ebd3cf;border-radius:8px;padding:12px 10px 12px 32px;min-width:0;}
+#meet-me .aba-grid>div::before{content:'✓';position:absolute;left:10px;top:12px;color:#985b60;font-weight:700;}
+#meet-me .aba-grid strong,#meet-me .aba-grid span{display:block;overflow-wrap:anywhere;}
+#meet-me .aba-grid strong{font-size:14px;color:#512c40;margin-bottom:4px;}
+#meet-me .aba-grid span{font-size:12px;line-height:1.5;color:#735e68;}
+@media(max-width:760px){#meet-me .meet-container{grid-template-columns:1fr;gap:24px;}#meet-me .meet-content{text-align:left;}}
+@media(max-width:480px){#meet-me .aba-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
